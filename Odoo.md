@@ -1,6 +1,6 @@
 Odoo:
 
-http://www.camptocamp.com/solution/odoo/
+http://www.camptocamp.com/solution/odoo/  
 https://www.youtube.com/watch?v=vXnOaFzFPmI
 http://fr.slideshare.net/nextma/gestion-de-la-paie-maroc-avec-openerp-7
 http://aitmlouk-addi.blogspot.com/2014/05/parametrer-eclipse-pour-debugger-et.html
