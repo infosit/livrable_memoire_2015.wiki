@@ -1,5 +1,5 @@
 Odoo:
-
+Favori Fatma  
 http://www.camptocamp.com/solution/odoo/  
 https://www.youtube.com/watch?v=vXnOaFzFPmI  
 http://fr.slideshare.net/nextma/gestion-de-la-paie-maroc-avec-openerp-7  
