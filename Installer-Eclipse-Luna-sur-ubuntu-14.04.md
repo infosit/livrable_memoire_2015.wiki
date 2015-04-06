@@ -3,15 +3,18 @@ REF: ABDELLATIF
 
 Installer Eclipse Luna sur ubuntu 14.04  
 
-Installer environnement java depuis logitheque ubuntu par une simple recherche sur openjdk et choisir openjdk java 7  
-Telecharger Eclipse(Luna) sur le site officiel : https://projects.eclipse.org/releases/luna veuillez choisir Eclipse IDE for Java Developers 32 ou 64 bit dépend de votre systeme   
-Apres l’extraction deplacer le dossier sur le chemin /opt:  
+1- Installer environnement java depuis logitheque ubuntu par une simple recherche sur openjdk et choisir openjdk java 7  
+2- Telecharger Eclipse(Luna) sur le site officiel : 
+https://projects.eclipse.org/releases/luna veuillez choisir Eclipse IDE for Java Developers 32 ou 64 bit dépend de votre systeme   
+3- Apres l’extraction deplacer le dossier sur le chemin /opt:  
 sudo cp -R '/home/user/Bureau/eclipse' '/opt'
-Installer le plugin PyDev en allant sur  
+4- Installer le plugin PyDev en allant sur  
 Help -> Marketplace    -> Entrer PyDev dans la barre de recherche      
 Et apres Eclipse va completer la tache                                                               
-Confirmer que cette application est fiable en cochant la case donnée  
+Confirmer que cette application est fiable en cochant la case donnée 
+ 
 et voila Eclipse est pret a l’utiliser pour developper en Python  
+
 Creer un projet python. on lui donne le nom odoo.   
 On prend les fichier et dossiers q’on telecharger et on les deplace dans le projet q’on a creé (vous le trouver sur workspace de votre eclipse)  
 On fait clique drois sur le projet dans eclipse et on choisi refresh  
