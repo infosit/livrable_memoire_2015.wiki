@@ -19,17 +19,17 @@ Couper le fichier odoo-server.conf de l’emplacement debian(dossier dans le prj
 Modifier odoo-server.conf en lui donnant les valeurs suivantes
 [options]  
 ; This is the password that allows database operations:  
-admin_passwd = admin
-db_host = False
-db_port = False
-db_user = odoo
-db_password = True
-addons_path = cheminDeVotreWorkspace/odoo/addons
-Remarque : Vous devez creer un utilisateur sur postgreSql qui porte le meme nom que l’utilisateur system
+admin_passwd = admin  
+db_host = False  
+db_port = False  
+db_user = odoo  
+db_password = True  
+addons_path = cheminDeVotreWorkspace/odoo/addons  
+Remarque : Vous devez creer un utilisateur sur postgreSql qui porte le meme nom que l’utilisateur system  
 
 
-template xml
-telechagre:
-Openerp-eclipse-xml-template.xml
-templates-openerp.xml
-http://openerp-eclipse-template.googlecode.com/svn/trunk/
+template xml  
+telechagre:  
+Openerp-eclipse-xml-template.xml  
+templates-openerp.xml  
+http://openerp-eclipse-template.googlecode.com/svn/trunk/  
