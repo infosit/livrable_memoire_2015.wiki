@@ -5,7 +5,8 @@ Installer Eclipse Luna sur ubuntu 14.04
 
 Installer environnement java depuis logitheque ubuntu par une simple recherche sur openjdk et choisir openjdk java 7  
 Telecharger Eclipse(Luna) sur le site officiel : https://projects.eclipse.org/releases/luna veuillez choisir Eclipse IDE for Java Developers 32 ou 64 bit dépend de votre systeme   
-Apres l’extraction deplacer le dossier sur le chemin /opt    (sudo cp -R '/home/user/Bureau/eclipse' '/opt')
+Apres l’extraction deplacer le dossier sur le chemin /opt:
+sudo cp -R '/home/user/Bureau/eclipse' '/opt'
 Installer le plugin PyDev en allant sur  
 Help -> Marketplace    -> Entrer PyDev dans la barre de recherche      
 Et apres Eclipse va completer la tache                                                               
