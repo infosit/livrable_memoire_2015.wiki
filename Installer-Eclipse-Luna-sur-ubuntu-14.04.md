@@ -7,7 +7,7 @@ REF: ABDELLATIF
 2- Telecharger Eclipse(Luna) sur le site officiel : 
 https://projects.eclipse.org/releases/luna veuillez choisir Eclipse IDE for Java Developers 32 ou 64 bit dépend de votre systeme   
 3- Apres l’extraction deplacer le dossier sur le chemin /opt:  
-sudo cp -R '/home/user/Bureau/eclipse' '/opt'
+sudo cp -R '/home/user/Bureau/eclipse' '/opt'  
 4- Installer le plugin PyDev en allant sur  
 Help -> Marketplace    -> Entrer PyDev dans la barre de recherche      
 Et apres Eclipse va completer la tache                                                               
