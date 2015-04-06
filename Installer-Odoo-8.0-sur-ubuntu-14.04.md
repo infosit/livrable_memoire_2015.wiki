@@ -1,0 +1,1 @@
+Installer Odoo 8.0 sur ubuntu 14.04
